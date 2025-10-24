@@ -1,0 +1,30 @@
+body {
+    background-color: #f0f8ff;
+    font-family: sans-serif;
+}
+
+#quiz-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#start-btn, #restart-btn {
+    display: block;
+    margin: 0 auto;
+}
+
+.btn-option {
+    transition: transform 0.1s;
+}
+
+.btn-option:hover {
+    transform: scale(1.05);
+}
+
+#correct-answers {
+    margin-top: 20px;
+}
